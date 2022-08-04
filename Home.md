@@ -7,3 +7,16 @@ Repository for ZMK firmware made with [ZMK](https://zmk.dev/docs)
 Arisu-inspired split keyboard w/ knob
 
 Keyboard layout editor: [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797)
+
+### Materials list
+* 2 nice!nano v2 microcontrollers (any pro-micro compatible microcontroller will fit, but the zmk firmware is for bluetooth with the nice!nano. i.e. with the pro-micro you'll have to use QMK instead)
+* 2 rechargeable batteries
+* 2 JST-PH connectors (optional, lets you disconnect the battery without desoldering)
+* 2 pairs of machine sockets and pins for microcontroller (optional, lets you remove the microcontroller from the board without desoldering)
+* 67 MX-compatible switches
+* 67 hot-swap sockets
+* 68 1N4148 diodes
+* 1 EC11 rotary encoder and knob
+* 5 2u screw-in/pcb-mount stabilizers
+* keycaps (check the KLE layouts above to verify that there's enough of the specific sizes in the set)
+* push button for reset (optional, can just use tweezers to short the contacts)
