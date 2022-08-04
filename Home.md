@@ -8,7 +8,8 @@ Arisu-inspired split keyboard w/ knob
 
 Keyboard layout editor: [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797)
 
-### Materials list
+### Parts
+* 1 pair of the pcbs obviously 
 * 2 nice!nano v2 microcontrollers (any pro-micro compatible microcontroller will fit, but the zmk firmware is for bluetooth with the nice!nano. i.e. with the pro-micro you'll have to use QMK instead)
 * 2 rechargeable batteries
 * 2 JST-PH connectors (optional, lets you disconnect the battery without desoldering)
