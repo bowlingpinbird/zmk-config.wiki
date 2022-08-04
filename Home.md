@@ -20,3 +20,8 @@ Keyboard layout editor: [left](http://www.keyboard-layout-editor.com/#/gists/d79
 * 5 2u screw-in/pcb-mount stabilizers
 * keycaps (check the KLE layouts above to verify that there's enough of the specific sizes in the set)
 * push button for reset (optional, can just use tweezers to short the contacts)
+
+### Tools
+* soldering iron and solder
+* flush cutters
+* tweezers
