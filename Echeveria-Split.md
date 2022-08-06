@@ -1,7 +1,7 @@
 Repository for ZMK firmware - made with [ZMK](https://zmk.dev/docs)
 
 ## echeveria split v1
-Arisu-inspired split keyboard w/ knob
+Arisu-inspired split keyboard w/ knob named after a genus of succulents because why not
 
 fyi for building this keyboard: I have files for a base made from stacked acrylic 3.0mm plates, but it's **extremely** scuffed. I'll include it here and link to it some time not now it's 9:20 and I can't be bothered to upload it)
 
