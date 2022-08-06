@@ -1,4 +1,3 @@
-# bowlingpinbird/zmk-config
 Repository for ZMK firmware - made with [ZMK](https://zmk.dev/docs)
 
 ## echeveria split v1
