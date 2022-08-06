@@ -4,6 +4,8 @@ Arisu-inspired split keyboard w/ knob named after a genus of succulents because 
 
 **Keyboard layout editor**: [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797) --> not indicative of the layout in the firmware because I'm too lazy to update everything, you can see the keymap in the [echeveria.keymap](https://github.com/bowlingpinbird/zmk-config/blob/master/config/boards/shields/echeveria/echeveria.keymap) file lolol
 
+If you want to make your own keymap, you can fork this repository and then change the .keymap file. Tbh I haven't figured out how forking or cloning for git really works yet... 
+
 **fyi about a case/base**: I made design files for a base made from stacked acrylic 3.0mm plates, but it's **extremely** scuffed. I'll include it here and link to it some time not now it's 9:20 and I can't be bothered to upload it. I also designed switch plates and a spacer in between with 1.5mm acrylic and 2.0mm acrylic, respectively, but I didn't order them since they were way too expensive so I can't say how good/bad they fit. Might be easier if you just plop the entire keyboard into a cardboard box but the acrylic does look very nice
 
 ## Parts
