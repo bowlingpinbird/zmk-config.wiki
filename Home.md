@@ -6,7 +6,7 @@ Repository for ZMK firmware - made with [ZMK](https://zmk.dev/docs)
 ## echeveria split v1
 Arisu-inspired split keyboard w/ knob
 
-Keyboard layout editor: [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797)
+Keyboard layout editor (not indicative of the layout in the firmware because I'm too lazy to update everything, you can see the keymap in the echeveria.keymap file lolol}): [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797)
 
 ### Parts
 * 1 pair of the pcbs obviously 
