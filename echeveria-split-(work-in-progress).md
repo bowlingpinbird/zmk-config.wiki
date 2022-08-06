@@ -1,6 +1,6 @@
 Arisu-inspired split keyboard w/ knob named after a genus of succulents because why not
 
-## Building
+# Building
 ### Parts
 
 links are where I got my parts, there may be better places
@@ -35,7 +35,7 @@ Start by flashing the microcontroller (MCU) with the firmware to make sure it's 
 
 _**TO DO: finish assembly instructions**_
 
-## Firmware
+# Firmware
 **Firmware made with** [ZMK](https://zmk.dev/docs) for use with the nice!nano v2
 
 How to get said firmware: go to the [Actions](https://github.com/bowlingpinbird/zmk-config/actions) tab in the top and find the latest workflow run with a green check mark. Under "Artifacts", download the firmware file, and then extract the .uf2 files to some random place. [Instructions for how to flash a nice!nano](https://nicekeyboards.com/docs/nice-nano/getting-started#flashing-firmware-and-bootloaders) if you're using that microcontroller
