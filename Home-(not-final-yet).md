@@ -27,4 +27,4 @@ links are where I got my parts, there may be better places
 ### Tools
 * soldering iron and solder
 * flush cutters
-* tweezers
+* tweezers unless you want to perish in frustration from handling tiny parts
