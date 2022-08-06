@@ -5,7 +5,7 @@ Arisu-inspired split keyboard w/ knob named after a genus of succulents because 
 
 links are where I got my parts, there may be better places
 * 1 pair of the pcbs obviously 
-* 2 [nice!nano v2 microcontrollers](https://typeractive.xyz/products/nice-nano) --> free shipping :D (see the note about microcontrollers in [Firmware](https://github.com/bowlingpinbird/zmk-config/wiki/echeveria-split-%28work-in-progress%29/_edit#firmware))
+* 2 [nice!nano v2 microcontrollers](https://typeractive.xyz/products/nice-nano) --> free shipping :D (see the note about microcontrollers in [Firmware](https://github.com/bowlingpinbird/zmk-config/wiki/echeveria-split-(work-in-progress)#firmware))
 * 2 rechargeable batteries ([typeractive](https://typeractive.xyz/collections/all) has some, I'd recommend getting the JST-PH connectors so you can remove the batteries easily)
 * 2 pairs of [machine sockets and pins for microcontroller](https://typeractive.xyz/products/machine-sockets-and-pins) (optional, lets you remove the microcontroller from the board without desoldering but kinda janky with soldering bc the part of the pins that bulge out don't fit tightly into the holes in the pcb)
 * 67 MX-compatible switches
