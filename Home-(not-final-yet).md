@@ -11,9 +11,9 @@ Firmware: go to the Actions tab in the top and find the latest workflow run with
 
 Keyboard layout editor (not indicative of the layout in the firmware because I'm too lazy to update everything, you can see the keymap in the echeveria.keymap file lolol): [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797)
 
-### Parts
+### Parts (links are where I got my parts, there may be better places)
 * 1 pair of the pcbs obviously 
-* 2 nice!nano v2 microcontrollers (any pro-micro compatible microcontroller will fit, but the zmk firmware is for bluetooth with the nice!nano. i.e. with the pro-micro you'll have to use QMK instead)
+* [2 nice!nano v2 microcontrollers](https://typeractive.xyz/products/nice-nano) --> free shipping! (any pro-micro compatible microcontroller will fit, but the zmk firmware is for bluetooth with the nice!nano. i.e. with the pro-micro you'll have to use QMK instead)
 * 2 rechargeable batteries
 * 2 JST-PH connectors (optional, lets you disconnect the battery without desoldering)
 * 2 pairs of machine sockets and pins for microcontroller (optional, lets you remove the microcontroller from the board without desoldering)
