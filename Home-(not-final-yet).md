@@ -20,7 +20,7 @@ links are where I got my parts, there may be better places
 * 67 [hot-swap sockets](https://www.amazon.com/gp/product/B096WZ6TJ5/ref=ox_sc_act_title_3?smid=A3HH0O874SI0OR&psc=1)
 * 68 [1N4148 diodes](https://keeb.io/collections/diy-parts/products/1n4148-diodes) --> no free shipping :(
 * 1 [EC11 rotary encoder](https://keeb.io/products/rotary-encoder-ec11) and [knob](https://keeb.io/collections/diy-parts/products/rotary-encoder-knob-ec11)
-* 5 2u screw-in/pcb-mount stabilizers
+* 5 2u screw-in/pcb-mount stabilizers ([set from Amazon](https://www.amazon.com/gp/product/B09ZV32GC5/ref=ewc_pr_img_1?smid=A2D2ZUZD9IEPI6&psc=1))
 * keycaps (check the KLE layouts above to verify that there's enough of the specific sizes in the set)
 * push button for reset (optional, can just use tweezers to short the contacts. I didn't get these bc Amazon only had massive packs and I don't need 118 extra buttons. If you want them, they look like [this](https://www.amazon.com/QTEATAK-Momentary-Tactile-Button-Switch/dp/B07VSNN9S2/ref=sr_1_20?crid=35A8W4N1RAXIS&keywords=push+button&qid=1659760714&sprefix=push+but%2Caps%2C163&sr=8-20))
 
