@@ -5,7 +5,7 @@ Arisu-inspired split keyboard w/ knob named after a genus of succulents because 
 
 links are where I got my parts, there may be better places
 * 1 pair of the pcbs obviously 
-* 2 [nice!nano v2 microcontrollers](https://typeractive.xyz/products/nice-nano) --> free shipping :D (any pro-micro compatible microcontroller will fit, but the zmk firmware is for bluetooth with the nice!nano. i.e. with the pro-micro you'll have to use QMK instead and it won't be wireless)
+* 2 [nice!nano v2 microcontrollers](https://typeractive.xyz/products/nice-nano) --> free shipping :D (see the note about microcontrollers in [Firmware](https://github.com/bowlingpinbird/zmk-config/wiki/echeveria-split-%28work-in-progress%29/_edit#firmware))
 * 2 rechargeable batteries ([typeractive](https://typeractive.xyz/collections/all) has some, I'd recommend getting the JST-PH connectors so you can remove the batteries easily)
 * 2 pairs of [machine sockets and pins for microcontroller](https://typeractive.xyz/products/machine-sockets-and-pins) (optional, lets you remove the microcontroller from the board without desoldering but kinda janky with soldering bc the part of the pins that bulge out don't fit tightly into the holes in the pcb)
 * 67 MX-compatible switches
@@ -24,9 +24,11 @@ links are where I got my parts, there may be better places
 * tweezers unless you want to perish in frustration from handling tiny parts
 
 ## Firmware
-**Firmware made with** [ZMK](https://zmk.dev/docs)
+**Firmware made with** [ZMK](https://zmk.dev/docs) for use with the nice!nano v2
 
-How to get said firmware: go to the [Actions](https://github.com/bowlingpinbird/zmk-config/actions) tab in the top and find the latest workflow run with a green check mark. Under "Artifacts", download the firmware file, and then extract the .uf2 files to some random place. [Instructions for how to flash a nice!nano](https://nicekeyboards.com/docs/nice-nano/getting-started#flashing-firmware-and-bootloaders) if you're using that microcontroller (this firmware only really works with the nice!nano, lemme know if you're going to use a pro-micro of sorts for QMK firmware)
+How to get said firmware: go to the [Actions](https://github.com/bowlingpinbird/zmk-config/actions) tab in the top and find the latest workflow run with a green check mark. Under "Artifacts", download the firmware file, and then extract the .uf2 files to some random place. [Instructions for how to flash a nice!nano](https://nicekeyboards.com/docs/nice-nano/getting-started#flashing-firmware-and-bootloaders) if you're using that microcontroller
+
+_**Note about microcontrollers**: The PCB is compatible with any Pro-Micro compatible microcontroller, like the Pro-Micro, Bit-C, Elite-C, etc. This ZMK firmware is designed for use with the nice!nano specifically for Bluetooth connection. Ngl, the nice!nano is 3 times as expensive as some of the other non-wireless microcontrollers that'll require 2 USB-C cables for connecting both halves. If you go with the other ones, they're usually compatible with QMK and lemme know so we can set up something for QMK._
 
 ## Keymap
 **Keyboard layout editor**: [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797) --> not indicative of the layout in the firmware, you can see the keymap in the [echeveria.keymap](https://github.com/bowlingpinbird/zmk-config/blob/master/config/boards/shields/echeveria/echeveria.keymap) file
