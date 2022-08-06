@@ -20,7 +20,7 @@ links are where I got my parts, there may be better places
 * 2 pairs of [machine sockets and pins for microcontroller](https://typeractive.xyz/products/machine-sockets-and-pins) (optional, lets you remove the microcontroller from the board without desoldering but kinda janky with soldering bc the part of the pins that bulge out don't fit tightly into the holes in the pcb)
 * 67 MX-compatible switches
 * 67 [hot-swap sockets](https://www.amazon.com/gp/product/B096WZ6TJ5/ref=ox_sc_act_title_3?smid=A3HH0O874SI0OR&psc=1)
-* 68 1N4148 diodes
+* 68 [1N4148 diodes](https://keeb.io/collections/diy-parts/products/1n4148-diodes)
 * 1 [EC11 rotary encoder](https://keeb.io/products/rotary-encoder-ec11) and [knob](https://keeb.io/collections/diy-parts/products/rotary-encoder-knob-ec11)
 * 5 2u screw-in/pcb-mount stabilizers
 * keycaps (check the KLE layouts above to verify that there's enough of the specific sizes in the set)
