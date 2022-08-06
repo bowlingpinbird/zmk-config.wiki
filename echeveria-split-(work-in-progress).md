@@ -1,16 +1,7 @@
 Arisu-inspired split keyboard w/ knob named after a genus of succulents because why not
 
-**Firmware made with** [ZMK](https://zmk.dev/docs)
-
-How to get said firmware: go to the [Actions](https://github.com/bowlingpinbird/zmk-config/actions) tab in the top and find the latest workflow run with a green check mark. Under "Artifacts", download the firmware file, and then extract the .uf2 files to some random place. [Instructions for how to flash a nice!nano](https://nicekeyboards.com/docs/nice-nano/getting-started#flashing-firmware-and-bootloaders) if you're using that microcontroller (this firmware only really works with the nice!nano, lemme know if you're going to use a pro-micro of sorts for QMK firmware)
-
-**Keyboard layout editor**: [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797) --> not indicative of the layout in the firmware because I'm too lazy to update everything, you can see the keymap in the [echeveria.keymap](https://github.com/bowlingpinbird/zmk-config/blob/master/config/boards/shields/echeveria/echeveria.keymap) file lolol
-
-If you want to make your own keymap, you can fork this repository and then change the .keymap file. Tbh I haven't figured out how forking or cloning for git really works yet... 
-
-**fyi about a case/base**: I made design files for a base made from stacked acrylic 3.0mm plates, but it's **extremely** scuffed. I'll include it here and link to it some time not now it's 9:20 and I can't be bothered to upload it. I also designed switch plates and a spacer in between with 1.5mm acrylic and 2.0mm acrylic, respectively, but I didn't order them since they were way too expensive so I can't say how good/bad they fit. Might be easier if you just plop the entire keyboard into a cardboard box but the acrylic does look very nice
-
-## Parts
+## Assembly
+### Parts
 
 links are where I got my parts, there may be better places
 * 1 pair of the pcbs obviously 
@@ -25,7 +16,19 @@ links are where I got my parts, there may be better places
 * keycaps (Check the KLE layouts above to verify that there's enough of the specific sizes in the set. [Here's the set I got](https://www.amazon.com/gp/product/B0965HK9SQ/ref=ewc_pr_img_4?smid=A257ALKOU7JKIJ&psc=1))
 * push button for reset (optional, can just use tweezers to short the contacts. I didn't get these bc Amazon only had massive packs and I don't need 118 extra buttons. If you want them, they look like [this](https://www.amazon.com/QTEATAK-Momentary-Tactile-Button-Switch/dp/B07VSNN9S2/ref=sr_1_20?crid=35A8W4N1RAXIS&keywords=push+button&qid=1659760714&sprefix=push+but%2Caps%2C163&sr=8-20))
 
-## Tools
+**fyi about a case/base**: I made design files for a base made from stacked acrylic 3.0mm plates, but it's **extremely** scuffed. I'll include it here and link to it some time not now it's 9:20 and I can't be bothered to upload it. I also designed switch plates and a spacer in between with 1.5mm acrylic and 2.0mm acrylic, respectively, but I didn't order them since they were way too expensive so I can't say how good/bad they fit. Might be easier if you just plop the entire keyboard into a cardboard box, but the acrylic does look very nice
+
+### Tools
 * soldering iron and solder
 * flush cutters
 * tweezers unless you want to perish in frustration from handling tiny parts
+
+## Firmware
+**Firmware made with** [ZMK](https://zmk.dev/docs)
+
+How to get said firmware: go to the [Actions](https://github.com/bowlingpinbird/zmk-config/actions) tab in the top and find the latest workflow run with a green check mark. Under "Artifacts", download the firmware file, and then extract the .uf2 files to some random place. [Instructions for how to flash a nice!nano](https://nicekeyboards.com/docs/nice-nano/getting-started#flashing-firmware-and-bootloaders) if you're using that microcontroller (this firmware only really works with the nice!nano, lemme know if you're going to use a pro-micro of sorts for QMK firmware)
+
+## Keymap
+**Keyboard layout editor**: [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797) --> not indicative of the layout in the firmware, you can see the keymap in the [echeveria.keymap](https://github.com/bowlingpinbird/zmk-config/blob/master/config/boards/shields/echeveria/echeveria.keymap) file
+
+If you want to make your own keymap, you can fork this repository and then change the .keymap file. Every time you commit a change, it'll auto run the GitHub Actions workflow and make the firmware. Tbh I haven't figured out how forking or cloning for git really works yet... 
