@@ -15,16 +15,16 @@ Keyboard layout editor (not indicative of the layout in the firmware because I'm
 
 links are where I got my parts, there may be better places
 * 1 pair of the pcbs obviously 
-* 2 [nice!nano v2 microcontrollers](https://typeractive.xyz/products/nice-nano) --> free shipping :D (any pro-micro compatible microcontroller will fit, but the zmk firmware is for bluetooth with the nice!nano. i.e. with the pro-micro you'll have to use QMK instead)
+* 2 [nice!nano v2 microcontrollers](https://typeractive.xyz/products/nice-nano) --> free shipping :D (any pro-micro compatible microcontroller will fit, but the zmk firmware is for bluetooth with the nice!nano. i.e. with the pro-micro you'll have to use QMK instead and it won't be wireless)
 * 2 rechargeable batteries ([typeractive](https://typeractive.xyz/products/) has some, I'd recommend getting the JST-PH connectors so you can remove the batteries easily)
 * 2 pairs of [machine sockets and pins for microcontroller](https://typeractive.xyz/products/machine-sockets-and-pins) (optional, lets you remove the microcontroller from the board without desoldering but kinda janky with soldering bc the part of the pins that bulge out don't fit tightly into the holes in the pcb)
 * 67 MX-compatible switches
 * 67 [hot-swap sockets](https://www.amazon.com/gp/product/B096WZ6TJ5/ref=ox_sc_act_title_3?smid=A3HH0O874SI0OR&psc=1)
 * 68 1N4148 diodes
-* 1 EC11 rotary encoder and knob
+* 1 [EC11 rotary encoder](https://keeb.io/products/rotary-encoder-ec11) and [knob](https://keeb.io/collections/diy-parts/products/rotary-encoder-knob-ec11)
 * 5 2u screw-in/pcb-mount stabilizers
 * keycaps (check the KLE layouts above to verify that there's enough of the specific sizes in the set)
-* push button for reset (optional, can just use tweezers to short the contacts)
+* push button for reset (optional, can just use tweezers to short the contacts. I didn't get these bc Amazon only had massive packs and I don't need 118 extra buttons. If you want them, they look like [this](https://www.amazon.com/QTEATAK-Momentary-Tactile-Button-Switch/dp/B07VSNN9S2/ref=sr_1_20?crid=35A8W4N1RAXIS&keywords=push+button&qid=1659760714&sprefix=push+but%2Caps%2C163&sr=8-20))
 
 ### Tools
 * soldering iron and solder
