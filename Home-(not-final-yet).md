@@ -1,10 +1,9 @@
 # bowlingpinbird/zmk-config
 Repository for ZMK firmware - made with [ZMK](https://zmk.dev/docs)
 
-***
-
 ## echeveria split v1
 Arisu-inspired split keyboard w/ knob
+
 fyi for building this keyboard: I have files for a base made from stacked acrylic 3.0mm plates, but it's **extremely** scuffed. I'll include it here and link to it some time not now it's 9:20 and I can't be bothered to upload it)
 
 Firmware: go to the Actions tab in the top and find the latest workflow run with a green check mark. Under "Artifacts", download the firmware file, and then extract the .uf2 files to some random place. [Instructions for how to flash a nice!nano](https://nicekeyboards.com/docs/nice-nano/getting-started#flashing-firmware-and-bootloaders) if you're using that microcontroller (this firmware only really works with the nice!nano, lemme know if you're going to use a pro-micro of sorts for QMK firmware)
