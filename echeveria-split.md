@@ -1,6 +1,7 @@
 Arisu-inspired split keyboard w/ knob named after a genus of succulents because why not
 
 **Firmware made with** [ZMK](https://zmk.dev/docs)
+
 How to get said firmware: go to the [Actions](https://github.com/bowlingpinbird/zmk-config/actions) tab in the top and find the latest workflow run with a green check mark. Under "Artifacts", download the firmware file, and then extract the .uf2 files to some random place. [Instructions for how to flash a nice!nano](https://nicekeyboards.com/docs/nice-nano/getting-started#flashing-firmware-and-bootloaders) if you're using that microcontroller (this firmware only really works with the nice!nano, lemme know if you're going to use a pro-micro of sorts for QMK firmware)
 
 **Keyboard layout editor**: [left](http://www.keyboard-layout-editor.com/#/gists/d7927f2077a2a1f0f8b42b8ed267a253) | [right](http://www.keyboard-layout-editor.com/#/gists/735ff046c914f822397af023a4270797) --> not indicative of the layout in the firmware because I'm too lazy to update everything, you can see the keymap in the [echeveria.keymap](https://github.com/bowlingpinbird/zmk-config/blob/master/config/boards/shields/echeveria/echeveria.keymap) file lolol
