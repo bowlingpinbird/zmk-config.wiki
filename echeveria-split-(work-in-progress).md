@@ -33,6 +33,8 @@ Start by flashing the microcontroller (MCU) with the firmware to make sure it's 
 --You could put the microcontroller on the front of the PCB, just that it'd be facing down and you won't be able to see the status LEDs. I designed it with the MCU facing down so it'd look cool in the acrylic base ehhhhhhhhhhhhhh kinda pointless
 4. If you don't have machine sockets and pins: Take the pins that came with the microcontroller, and stick the long end in the PCB. Solder it and cut off the excess with the flush cutters. Solder the MCU to the short pins. 
 
+_**TO DO: finish assembly instructions**_
+
 ## Firmware
 **Firmware made with** [ZMK](https://zmk.dev/docs) for use with the nice!nano v2
 
